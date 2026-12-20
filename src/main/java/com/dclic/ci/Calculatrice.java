@@ -24,6 +24,6 @@ public class Calculatrice {
 
     /** Prix TTC arrondi au franc, à partir d'un prix HT et d'un taux en % (ex. 18). */
     public long prixTTC(long prixHT, int tauxTVA) {
-        return Math.round(prixHT * (1 + tauxTVA / 10.0));
+        return Math.round(prixHT * (1 + tauxTVA / 100.0));
     }
 }
